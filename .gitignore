@@ -1,0 +1,4 @@
+.DS_Store
+.claude/
+image_data.js
+gen_images.py
